@@ -63,6 +63,7 @@ async function main() {
     options: {
       allowDangerouslySkipPermissions: true,
       continue: true,
+      model: "sonnet",
       permissionMode: "bypassPermissions",
       outputFormat: {
         type: "json_schema",
