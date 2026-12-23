@@ -27,6 +27,7 @@ async function main() {
     prompt: PROMPT,
     options: {
       continue: true,
+      model: "sonnet",
       allowDangerouslySkipPermissions: true,
       permissionMode: "bypassPermissions",
       outputFormat: {
